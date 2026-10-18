@@ -1,31 +1,85 @@
 {
   "version": "2.0",
-  "dataset_id": "on008544",
-  "source": "openneuro",
-  "source_id": "ds008544",
+  "pipeline_stage": "validated",
   "title": "Open mobile Diffuse Optical Tomography Dataset Under Cognitive-Motor Dual-Task Interference\n",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Robert Kwaśniak": {},
     "Dariusz Zapała": {},
     "Paweł Augustynowicz": {},
     "Arkadiusz Ziółkowski": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008544.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008544",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008544",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.31219/osf.io/7nmcp",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "nirs"
   ],
-  "datatypes": [
-    "nirs"
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "36 B (1 files)"
   ],
-  "acknowledgements": "This research was part of the project \"BrainHolter - An Innovative Autonomous fNIRS System for Long-Term Brain Activity Monitoring,\" with support of the European Union Funds."
+  "formats": [
+    ".json",
+    ".jsonl",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "An open mobile diffuse optical tomography (fNIRS) dataset recorded while participants performed cognitive-motor dual-task interference paradigms. The recordings are organized according to the fNIRS-BIDS specification. The dataset was collected as part of the BrainHolter project, which develops an autonomous fNIRS system for long-term brain activity monitoring.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "dual-task interference"
+    },
+    {
+      "term": "cognitive-motor"
+    },
+    {
+      "term": "mobile brain imaging"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "European Union",
+      "award_title": "BrainHolter - An Innovative Autonomous fNIRS System for Long-Term Brain Activity Monitoring"
+    }
+  ],
+  "source_hash": "3293b078b388fde3479783fbb0e1fbe2045fa2255e7f3d2f38b1c6c6b314ad52"
 }
