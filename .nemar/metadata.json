@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open mobile Diffuse Optical Tomography Dataset Under Cognitive-Motor Dual-Task Interference\n",
+  "description": "An open mobile diffuse optical tomography (fNIRS) dataset collected during cognitive-motor dual-task interference. It was recorded with a mobile system developed in the BrainHolter project, which aims at long-term brain activity monitoring. The data are organized in BIDS format with fNIRS extensions.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,50 +11,6 @@
     "Paweł Augustynowicz": {},
     "Arkadiusz Ziółkowski": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008544.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008544",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008544",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.31219/osf.io/7nmcp",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "3.08 GB (79 files)"
-  ],
-  "formats": [
-    ".json",
-    ".jsonl",
-    ".md",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "An open mobile diffuse optical tomography (fNIRS) dataset recorded during cognitive-motor dual-task interference. It was collected with a mobile, autonomous fNIRS system to monitor brain activity while participants performed combined cognitive and motor tasks. The data are organized in BIDS format with the fNIRS extension.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -76,11 +33,54 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/on008544",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008544",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.31219/osf.io/7nmcp",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008544.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
   "funding_references": [
     {
       "funder_name": "European Union",
       "award_title": "BrainHolter - An Innovative Autonomous fNIRS System for Long-Term Brain Activity Monitoring"
     }
   ],
-  "source_hash": "3293b078b388fde3479783fbb0e1fbe2045fa2255e7f3d2f38b1c6c6b314ad52"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "3.08 GB (79 files)"
+  ],
+  "formats": [
+    ".json",
+    ".jsonl",
+    ".md",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "81a9fda37fcaa567822cf9ec1cf0dcac5a4b21d2153a27bdb4018a004f01ea1c"
 }
